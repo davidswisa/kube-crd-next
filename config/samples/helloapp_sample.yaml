@@ -1,0 +1,8 @@
+apiVersion: demo.example.com/v1alpha1
+kind: HelloApp
+metadata:
+  name: my-first-hello
+  namespace: demo-ns
+spec:
+  message: "Hello from Go CRD!"
+  count: 3
